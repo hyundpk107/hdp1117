@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thanh toán – Cinemax</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="site-header"></div>
+<main>
+<div class="wrap page-title"><h1>Combo và thanh toán</h1><p class="mute"></p></div><div class="wrap">
+<ol class="steps"><li>Chọn ghế</li><li class="on">Combo</li><li>Thanh toán</li><li>Vé điện tử</li></ol>
+<div class="book"><div>
+<h2 style="margin-bottom:14px">Chọn combo</h2><div class="grid g3"><div class="panel"><div class="ph" style="min-height:110px">Ảnh combo</div><h3 style="margin:10px 0 4px">Combo 1</h3><p class="mute">1 bắp + 1 nước</p><p class="total" style="font-size:1.1rem">69.000đ</p><div class="qty"><button>−</button>0<button>+</button></div></div><div class="panel"><div class="ph" style="min-height:110px">Ảnh combo</div><h3 style="margin:10px 0 4px">Combo 2</h3><p class="mute">1 bắp + 1 nước</p><p class="total" style="font-size:1.1rem">79.000đ</p><div class="qty"><button>−</button>0<button>+</button></div></div><div class="panel"><div class="ph" style="min-height:110px">Ảnh combo</div><h3 style="margin:10px 0 4px">Combo 3</h3><p class="mute">1 bắp + 1 nước</p><p class="total" style="font-size:1.1rem">89.000đ</p><div class="qty"><button>−</button>0<button>+</button></div></div></div>
+<div class="panel" style="margin-top:22px"><h3>Mã giảm giá</h3><div class="news" style="justify-content:start;margin-top:10px"><input placeholder="Nhập mã" aria-label="Mã giảm giá"><button class="btn sm">Áp dụng</button></div><p class="err"></p></div>
+<div class="panel" style="margin-top:22px"><h3 style="margin-bottom:14px">Thanh toán</h3><div class="form"><div><label>Họ tên</label><input></div><div><label>Email</label><input type="email"></div><div class="full"><label>Số điện thoại</label><input type="tel"></div>
+<div class="full"><label>Phương thức</label><select><option>Thẻ ngân hàng</option><option>Ví điện tử</option><option>Chuyển khoản</option></select></div>
+<div class="full paycard"><span>•••• •••• •••• ••••</span><span class="mute">HỌ TÊN · MM/YY</span></div>
+<div><label>Số thẻ</label><input placeholder="0000 0000 0000 0000"></div><div><label>Hết hạn / CVV</label><input placeholder="MM/YY · CVV"></div></div></div></div>
+<aside><div class="glass"><div class="timer" style="margin-bottom:14px">⏱ 08:15</div><h3>Đơn hàng</h3><ul class="sum" style="margin:12px 0"><li><span>Vé (2 ghế)</span><b>180.000đ</b></li><li><span>Combo</span><b>0đ</b></li><li><span>Voucher</span><b>–0đ</b></li></ul><p class="total">180.000đ</p><button class="btn block" style="margin-top:14px" data-open="eticket">Thanh toán</button></div></aside></div></div>
+</main>
+<div class="modal" id="eticket" hidden role="dialog" aria-modal="true"><div class="box"><button class="x" data-close aria-label="Đóng">✕</button><div class="center"><h2>Đặt vé thành công</h2></div><div class="ticket" style="margin:18px 0 0;grid-template-columns:1fr"><div class="main"><div class="poster" style="--h:10">🎬</div><div><h3>Tên phim</h3><p class="mute">Cinemax Bà Triệu<br>03/12 · 18:30<br>Ghế F6, F7</p></div></div><div class="qrbox" style="border-left:0;border-top:2px dashed var(--line)"><div class="qr"></div><b>Mã: ABC123</b></div></div><div style="display:flex;gap:10px;justify-content:center;margin-top:16px"><a class="btn" href="my-tickets.html">Lưu vào Vé của tôi</a><button class="btn ghost">In vé</button></div></div></div>
+<div id="site-footer"></div>
+<script src="js/layout.js"></script>
+</body></html>

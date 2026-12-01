@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Chi tiết phim – Cinemax</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main>
+        <section class="hero" style="min-height:440px">
+            <div class="wrap" style="display:flex;gap:32px;align-items:center;flex-wrap:wrap">
+                <div class="poster" style="--h:200;width:240px">🎬</div>
+                <div style="flex:1;min-width:260px">
+                    <h1>TÊN PHIM</h1>
+                    <div class="meta">
+                        <span style="color:var(--gold)">★ 8.5 (1.2k đánh giá)</span>
+                        <span class="badge">T16</span>
+                        <span class="badge line">2D</span>
+                        <span class="badge line">IMAX</span>
+                    </div>
+                    <p class="mute" style="max-width:520px">Nội dung tóm tắt ngắn của phim sẽ hiển thị ở đây.</p>
+                    <div class="acts">
+                        <button class="btn ghost" data-open="trailer">▶ Trailer</button>
+                        <a class="btn" href="showtimes.html">Đặt vé</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="wrap section">
+            <div class="grid g2">
+                <div class="panel">
+                    <h3>Thông tin phim</h3>
+                    <table class="infotbl" style="width:100%;margin-top:10px">
+                        <tr>
+                            <td>Đạo diễn</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Diễn viên</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Thể loại</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Thời lượng</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Khởi chiếu</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Ngôn ngữ</td>
+                            <td>—</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="panel">
+                    <h3>Đánh giá</h3>
+                    <h2 style="color:var(--gold);margin:8px 0">4.5 ★★★★☆</h2>
+                    <div class="bar">5★<i style="--w:70%"></i>70%</div>
+                    <div class="bar">4★<i style="--w:20%"></i>20%</div>
+                    <div class="bar">3★<i style="--w:6%"></i>6%</div>
+                    <div class="bar">2★<i style="--w:3%"></i>3%</div>
+                    <div class="bar">1★<i style="--w:1%"></i>1%</div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Diễn viên</h2>
+                </div>
+                <div class="cast">
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                    <div>
+                        <div class="avatar">A</div>
+                        Diễn viên
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Bình luận</h2>
+                </div>
+                <div class="review">
+                    <div class="avatar">U</div>
+                    <div>
+                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
+                        <p class="mute">Nội dung bình luận mẫu.</p>
+                    </div>
+                </div>
+                <div class="review">
+                    <div class="avatar">U</div>
+                    <div>
+                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
+                        <p class="mute">Nội dung bình luận mẫu.</p>
+                    </div>
+                </div>
+                <div class="review">
+                    <div class="avatar">U</div>
+                    <div>
+                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
+                        <p class="mute">Nội dung bình luận mẫu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="sticky-cta">
+            <a class="btn block" href="showtimes.html">Đặt vé</a>
+        </div>
+    </main>
+
+    <div class="modal" id="trailer" hidden role="dialog" aria-modal="true">
+        <div class="box">
+            <button class="x" data-close aria-label="Đóng">✕</button>
+            <h3 style="margin-bottom:12px">Trailer</h3>
+            <div class="ph vid">Khung video YouTube</div>
+        </div>
+    </div>
+
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
+</body>
+</html>
