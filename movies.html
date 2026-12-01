@@ -1,89 +1,291 @@
+
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Phim – Cinemax</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | Group 2 Cinema</title>
+    <link rel="stylesheet" href="member1.css">
 </head>
 
 <body>
-    <div id="site-header"></div>
 
-    <main>
-        <div class="wrap page-title">
-            <h1>MOVIES</h1>
-            <p class="mute">Chọn phim bạn muốn xem</p>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-inner">
+
+            <a class="logo" href="index.html">
+                GROUP 2
+                <span>CINEMA</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="movies.html" class="active">Movies</a>
+                <a href="showtimes.html">Showtimes</a>
+                <a href="cinemas.html">Cinemas</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="membership.html">Membership</a>
+                <a href="festival.html">Festival</a>
+            </nav>
+
+            <div class="header-right">
+                <a href="my-tickets.html" class="btn btn-small">
+                    My Tickets
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- PAGE TITLE -->
+        <section class="movies-heading">
+
+            <div class="movies-decoration"></div>
+
+            <h1>Movies</h1>
+
+            <p>
+                Discover, explore and book your next cinema experience
+            </p>
+
+        </section>
+
+        <!-- TABS AND SEARCH -->
+        <div class="movie-toolbar">
+
+            <div class="tabs">
+
+                <a href="#now-showing" class="tab active">
+                    Now Showing
+                </a>
+
+                <a href="#coming-soon" class="tab">
+                    Coming Soon
+                </a>
+
+            </div>
+
+            <input type="search"
+                   class="search"
+                   placeholder="Search movies..."
+                   aria-label="Search movies">
+
         </div>
 
-        <div class="wrap">
-            <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
-                <div class="tabs">
-                    <button class="on">Now Showing</button>
-                    <button>Coming Soon</button>
-                </div>
-                <input style="max-width:280px" placeholder="Search..." aria-label="Tìm phim">
-            </div>
-
-            <div class="chips">
-                <button class="on">Tất cả</button>
-                <button>Action</button>
-                <button>Horror</button>
-                <button>Comedy</button>
-                <button>Romance</button>
-                <button>Cartoon</button>
-            </div>
-
-            <p class="mute" style="margin-bottom:16px">Tìm thấy 8 phim</p>
-
-            <div class="grid g4">
-                <article class="mcard">
-                    <div class="poster" style="--h:47">🎬<span class="badge age">T16</span><span class="star">★ 8.1</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Home Alone</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:94">🎬<span class="badge age">T16</span><span class="star">★ 8.2</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 2</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:141">🎬<span class="badge age">T16</span><span class="star">★ 8.3</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 3</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:188">🎬<span class="badge age">T16</span><span class="star">★ 8.4</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 4</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:235">🎬<span class="badge age">T16</span><span class="star">★ 8.5</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 5</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:282">🎬<span class="badge age">T16</span><span class="star">★ 8.6</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 6</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:329">🎬<span class="badge age">T16</span><span class="star">★ 8.7</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 7</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-                <article class="mcard">
-                    <div class="poster" style="--h:376">🎬<span class="badge age">T16</span><span class="star">★ 8.8</span><div class="ov"><a class="btn sm" href="showtimes.html">Đặt vé</a><a class="btn sm ghost" href="movie-detail.html">Chi tiết</a></div></div>
-                    <h3>Tên phim 8</h3>
-                    <p class="mute">2h10 · Hành động · 2D</p>
-                </article>
-            </div>
+        <!-- GENRE FILTER -->
+        <div class="filters">
+            <span class="filter active">All</span>
+            <span class="filter">Action</span>
+            <span class="filter">Drama</span>
+            <span class="filter">Romance</span>
+            <span class="filter">Comedy</span>
+            <span class="filter">Thriller</span>
+            <span class="filter">Fantasy</span>
         </div>
+
+        <!-- NOW SHOWING -->
+        <section id="now-showing" class="section">
+
+            <div class="list-heading">
+
+                <h2>Now Showing (4)</h2>
+
+                <select class="sort" aria-label="Sort movies">
+                    <option>Sort by: Popular</option>
+                    <option>Highest Rated</option>
+                    <option>Newest</option>
+                </select>
+
+            </div>
+
+            <div class="movie-grid">
+
+                <!-- MOVIE 1 -->
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>Memory of Us</h3>
+
+                    <div class="movie-meta">
+                        <span>Drama · Romance</span>
+                        <span>2h 01m</span>
+                    </div>
+
+                    <p class="rating">★ 8.6</p>
+
+                    <a href="showtimes.html" class="btn btn-block">
+                        Book Now
+                    </a>
+
+                </article>
+
+                <!-- MOVIE 2 -->
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>Black Bard</h3>
+
+                    <div class="movie-meta">
+                        <span>Action · Adventure</span>
+                        <span>2h 18m</span>
+                    </div>
+
+                    <p class="rating">★ 8.4</p>
+
+                    <a href="showtimes.html" class="btn btn-block">
+                        Book Now
+                    </a>
+
+                </article>
+
+                <!-- MOVIE 3 -->
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>The Northern Light</h3>
+
+                    <div class="movie-meta">
+                        <span>Adventure · Fantasy</span>
+                        <span>2h 10m</span>
+                    </div>
+
+                    <p class="rating">★ 8.5</p>
+
+                    <a href="showtimes.html" class="btn btn-block">
+                        Book Now
+                    </a>
+
+                </article>
+
+                <!-- MOVIE 4 -->
+                <article class="movie-card">
+
+                    <a href="movie-detail.html">
+
+                        <div class="image-placeholder poster">
+                            Insert poster
+                        </div>
+
+                        <h3>A Winter Promise</h3>
+
+                    </a>
+
+                    <div class="movie-meta">
+                        <span>Romance · Drama</span>
+                        <span>2h 05m</span>
+                    </div>
+
+                    <p class="rating">★ 8.7</p>
+
+                    <a href="showtimes.html" class="btn btn-block">
+                        Book Now
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- COMING SOON -->
+        <section id="coming-soon" class="section">
+
+            <div class="list-heading">
+                <h2>Coming Soon (3)</h2>
+            </div>
+
+            <div class="movie-grid">
+
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>Whispering Pines</h3>
+                    <p>Mystery · Thriller</p>
+
+                    <span class="release-date">
+                        Dec 20
+                    </span>
+
+                </article>
+
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>Canvas of Time</h3>
+                    <p>Drama · Art</p>
+
+                    <span class="release-date">
+                        Dec 27
+                    </span>
+
+                </article>
+
+                <article class="movie-card">
+
+                    <div class="image-placeholder poster">
+                        Insert poster
+                    </div>
+
+                    <h3>Winter Memories</h3>
+                    <p>Romance · Drama</p>
+
+                    <span class="release-date">
+                        Jan 03
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <div id="site-footer"></div>
-    <script src="js/layout.js"></script>
+    <!-- FOOTER -->
+    <div class="footer-decoration"></div>
+
+    <footer>
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">
+                GROUP 2
+                <span>CINEMA</span>
+            </a>
+
+            <div class="footer-links">
+                <a href="cinemas.html">About</a>
+                <a href="feedback.html">Help & FAQ</a>
+                <a href="feedback.html">Contact</a>
+                <a href="membership.html">Membership</a>
+                <a href="festival.html">Festival</a>
+            </div>
+
+            <div class="footer-social">
+                <span>◎</span>
+                <span>f</span>
+                <span>▷</span>
+            </div>
+
+        </div>
+    </footer>
+
 </body>
 </html>
