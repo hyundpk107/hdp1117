@@ -1,163 +1,333 @@
+
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Chi tiết phim – Cinemax</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Winter Promise | Group 2 Cinema</title>
+    <link rel="stylesheet" href="member1.css">
 </head>
 
 <body>
-    <div id="site-header"></div>
 
-    <main>
-        <section class="hero" style="min-height:440px">
-            <div class="wrap" style="display:flex;gap:32px;align-items:center;flex-wrap:wrap">
-                <div class="poster" style="--h:200;width:240px">🎬</div>
-                <div style="flex:1;min-width:260px">
-                    <h1>TÊN PHIM</h1>
-                    <div class="meta">
-                        <span style="color:var(--gold)">★ 8.5 (1.2k đánh giá)</span>
-                        <span class="badge">T16</span>
-                        <span class="badge line">2D</span>
-                        <span class="badge line">IMAX</span>
-                    </div>
-                    <p class="mute" style="max-width:520px">Nội dung tóm tắt ngắn của phim sẽ hiển thị ở đây.</p>
-                    <div class="acts">
-                        <button class="btn ghost" data-open="trailer">▶ Trailer</button>
-                        <a class="btn" href="showtimes.html">Đặt vé</a>
-                    </div>
-                </div>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-inner">
+
+            <a class="logo" href="index.html">
+                GROUP 2
+                <span>CINEMA</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="movies.html" class="active">Movies</a>
+                <a href="showtimes.html">Showtimes</a>
+                <a href="cinemas.html">Cinemas</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="membership.html">Membership</a>
+                <a href="festival.html">Festival</a>
+            </nav>
+
+            <div class="header-right">
+                <a href="my-tickets.html" class="btn btn-small">
+                    My Tickets
+                </a>
             </div>
-        </section>
 
-        <div class="wrap section">
-            <div class="grid g2">
-                <div class="panel">
-                    <h3>Thông tin phim</h3>
-                    <table class="infotbl" style="width:100%;margin-top:10px">
-                        <tr>
-                            <td>Đạo diễn</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>Diễn viên</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>Thể loại</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>Thời lượng</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>Khởi chiếu</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>Ngôn ngữ</td>
-                            <td>—</td>
-                        </tr>
-                    </table>
-                </div>
+        </div>
+    </header>
 
-                <div class="panel">
-                    <h3>Đánh giá</h3>
-                    <h2 style="color:var(--gold);margin:8px 0">4.5 ★★★★☆</h2>
-                    <div class="bar">5★<i style="--w:70%"></i>70%</div>
-                    <div class="bar">4★<i style="--w:20%"></i>20%</div>
-                    <div class="bar">3★<i style="--w:6%"></i>6%</div>
-                    <div class="bar">2★<i style="--w:3%"></i>3%</div>
-                    <div class="bar">1★<i style="--w:1%"></i>1%</div>
-                </div>
-            </div>
+    <main class="container">
+
+        <!-- BREADCRUMB -->
+        <div class="breadcrumb">
+
+            <a href="movies.html">&larr; Movies</a>
+
+            <span>/</span>
+
+            <span>A Winter Promise</span>
+
         </div>
 
-        <section class="section">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2>Diễn viên</h2>
-                </div>
-                <div class="cast">
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                    <div>
-                        <div class="avatar">A</div>
-                        Diễn viên
-                    </div>
-                </div>
+        <!-- MOVIE INFORMATION -->
+        <section class="detail-grid">
+
+            <div class="image-placeholder detail-poster">
+                Insert A Winter Promise poster
             </div>
+
+            <div class="detail-info">
+
+                <h1>A Winter Promise</h1>
+
+                <p class="detail-genre">
+                    Romance · Drama
+                    <span class="age-tag">PG-13</span>
+                </p>
+
+                <div class="detail-rating">
+
+                    <span class="stars">★★★★☆</span>
+
+                    <strong>8.7</strong>
+
+                    <small>(2,436 reviews)</small>
+
+                </div>
+
+                <table class="info-table">
+
+                    <tr>
+                        <td>Duration</td>
+                        <td>2h 05m</td>
+                    </tr>
+
+                    <tr>
+                        <td>Release Date</td>
+                        <td>Dec 01, 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Director</td>
+                        <td>Ethan Cole</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cast</td>
+                        <td>Lena Whitman, Noah Carter</td>
+                    </tr>
+
+                    <tr>
+                        <td>Language</td>
+                        <td>English</td>
+                    </tr>
+
+                    <tr>
+                        <td>Subtitles</td>
+                        <td>English, Vietnamese</td>
+                    </tr>
+
+                </table>
+
+                <div class="actions">
+
+                    <a href="showtimes.html" class="btn">
+                        Book Now
+                    </a>
+
+                    <a href="#trailer" class="btn btn-outline">
+                        &#9654; Watch Trailer
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section class="section">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2>Bình luận</h2>
-                </div>
-                <div class="review">
-                    <div class="avatar">U</div>
-                    <div>
-                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
-                        <p class="mute">Nội dung bình luận mẫu.</p>
-                    </div>
-                </div>
-                <div class="review">
-                    <div class="avatar">U</div>
-                    <div>
-                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
-                        <p class="mute">Nội dung bình luận mẫu.</p>
-                    </div>
-                </div>
-                <div class="review">
-                    <div class="avatar">U</div>
-                    <div>
-                        <b>Người dùng</b> <span style="color:var(--gold)">★★★★☆</span> <span class="mute">01/12/2026</span>
-                        <p class="mute">Nội dung bình luận mẫu.</p>
-                    </div>
-                </div>
-            </div>
+        <!-- SYNOPSIS -->
+        <section class="detail-section">
+
+            <h2>Synopsis</h2>
+
+            <p>
+                When two childhood friends reunite in their snowy hometown
+                after years apart, an unfinished promise brings them closer
+                than ever. A heartfelt story about love, timing, and the
+                courage to start again.
+            </p>
+
         </section>
 
-        <div class="sticky-cta">
-            <a class="btn block" href="showtimes.html">Đặt vé</a>
-        </div>
+        <!-- CAST -->
+        <section class="detail-section">
+
+            <div class="detail-section-heading">
+                <h2>Cast</h2>
+            </div>
+
+            <div class="cast-grid">
+
+                <article class="cast-card">
+
+                    <div class="image-placeholder cast-image">
+                        Insert photo
+                    </div>
+
+                    <h3>Lena Whitman</h3>
+                    <p>Emma Collins</p>
+
+                </article>
+
+                <article class="cast-card">
+
+                    <div class="image-placeholder cast-image">
+                        Insert photo
+                    </div>
+
+                    <h3>Noah Carter</h3>
+                    <p>Daniel Reed</p>
+
+                </article>
+
+                <article class="cast-card">
+
+                    <div class="image-placeholder cast-image">
+                        Insert photo
+                    </div>
+
+                    <h3>Mila Hayes</h3>
+                    <p>Julia Park</p>
+
+                </article>
+
+                <article class="cast-card">
+
+                    <div class="image-placeholder cast-image">
+                        Insert photo
+                    </div>
+
+                    <h3>Lucas Grant</h3>
+                    <p>Ryan Moore</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="detail-section">
+
+            <div class="detail-section-heading">
+
+                <h2>Reviews <small>(2,436)</small></h2>
+
+                <a href="feedback.html" class="btn btn-outline btn-small">
+                    Write a Review
+                </a>
+
+            </div>
+
+            <article class="review-card">
+
+                <div class="review-avatar">S</div>
+
+                <div>
+
+                    <div class="review-top">
+
+                        <h3>Sophia R.</h3>
+
+                        <span class="stars">★★★★★</span>
+
+                        <small>2 days ago</small>
+
+                    </div>
+
+                    <p>
+                        A warm and beautiful film.
+                        The chemistry between the leads is amazing!
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="review-card">
+
+                <div class="review-avatar">D</div>
+
+                <div>
+
+                    <div class="review-top">
+
+                        <h3>David M.</h3>
+
+                        <span class="stars">★★★★☆</span>
+
+                        <small>4 days ago</small>
+
+                    </div>
+
+                    <p>
+                        A touching story with stunning winter imagery.
+                        Highly recommended.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="review-card">
+
+                <div class="review-avatar">E</div>
+
+                <div>
+
+                    <div class="review-top">
+
+                        <h3>Emily K.</h3>
+
+                        <span class="stars">★★★★★</span>
+
+                        <small>5 days ago</small>
+
+                    </div>
+
+                    <p>
+                        Emotional, gentle and full of heart.
+                        A perfect choice for the holiday season.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- TRAILER -->
+        <section class="detail-section" id="trailer">
+
+            <h2>Official Trailer</h2>
+
+            <div class="image-placeholder trailer-frame">
+                Insert trailer video
+            </div>
+
+        </section>
+
     </main>
 
-    <div class="modal" id="trailer" hidden role="dialog" aria-modal="true">
-        <div class="box">
-            <button class="x" data-close aria-label="Đóng">✕</button>
-            <h3 style="margin-bottom:12px">Trailer</h3>
-            <div class="ph vid">Khung video YouTube</div>
-        </div>
-    </div>
+    <!-- FOOTER -->
+    <div class="footer-decoration"></div>
 
-    <div id="site-footer"></div>
-    <script src="js/layout.js"></script>
+    <footer>
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">
+                GROUP 2
+                <span>CINEMA</span>
+            </a>
+
+            <div class="footer-links">
+                <a href="cinemas.html">About</a>
+                <a href="feedback.html">Help & FAQ</a>
+                <a href="feedback.html">Contact</a>
+                <a href="membership.html">Membership</a>
+                <a href="festival.html">Festival</a>
+            </div>
+
+            <div class="footer-social">
+                <span>◎</span>
+                <span>f</span>
+                <span>▷</span>
+            </div>
+
+        </div>
+    </footer>
+
 </body>
 </html>
